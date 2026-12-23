@@ -13,8 +13,10 @@ Our student members explore how engineering can improve healthcare through works
 
 ### Chapter tools
 
-**[CONVERGE 1.0 email signature generator](https://ieee-embs-iit.github.io/converge-signature/)**
+**[Email signature generator](https://ieee-embs-iit.github.io/signatures/)**
 
-Committee members can create a signature for outreach emails, copy it with the project logo and follow the Gmail setup guide. Your contact details stay in your browser.
+Choose the chapter, [CONVERGE 1.0](https://ieee-embs-iit.github.io/signatures/#preset=converge) or **Other project**. Add your details and copy the signature into Gmail.
 
-[View the generator source code](https://github.com/IEEE-EMBS-IIT/converge-signature)
+Project leads can use **Copy project link** to share a project name, accent colour and logo with the team. The link excludes sender details.
+
+[View the generator source code](https://github.com/IEEE-EMBS-IIT/signatures)
